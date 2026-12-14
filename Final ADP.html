@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Form Validation</h2>
+
+<form onsubmit="return validate()">
+<input id="name" placeholder="Username">
+<input id="pass" type="password" placeholder="Password">
+<button>Submit</button>
+</form>
+
+<script>
+function validate() {
+  let n = document.getElementById("name").value;
+  let p = document.getElementById("pass").value;
+
+  if(n == "" || p == "") {
+    alert("Fill all fields");
+    return false;
+  }
+  alert("Form Submitted Successfully");
+  return true;
+}
+</script>
+</body>
+</html>
